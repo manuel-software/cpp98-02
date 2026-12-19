@@ -11,6 +11,7 @@
 /* ************************************************************************** */
 
 #include "Point.hpp"
+#include <cstdlib>
 
 Point	parse(std::string str)
 {
