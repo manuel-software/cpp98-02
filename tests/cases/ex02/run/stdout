@@ -1,0 +1,52 @@
+Default constructor called
+Int constructor called
+Float constructor called
+Default constructor called
+Destructor called
+Destructor called
+0
+0.00390625
+0.00390625
+Copy constructor called
+Copy assignment operator called
+0.00390625
+Destructor called
+0.0078125
+10.1016
+10.1016
+0.0078125
+0.00390625
+0.00390625
+Copy constructor called
+Copy assignment operator called
+0.00390625
+Destructor called
+Copy constructor called
+Copy assignment operator called
+0
+Destructor called
+-0.00390625
+-0.00390625
+Copy constructor called
+Copy assignment operator called
+Int constructor called
+Float constructor called
+Default constructor called
+Destructor called
+Destructor called
+Int constructor called
+Default constructor called
+4.52344
+Destructor called
+Destructor called
+Float constructor called
+Default constructor called
+0.324219
+Destructor called
+Destructor called
+2.52344
+-0.00390625
+Destructor called
+Destructor called
+Destructor called
+Destructor called
